@@ -29,7 +29,7 @@
       x = 1
       print(x)
       ```
-  2. Python supports two types of numbers - integers and floating point numbers. (And more complicated stuff too, but we're not going into that)
+  2. Python supports several types of numbers - integers and floating point numbers. (And more complicated stuff too, but we're not going into that)
       - Integers: myint = 7
       - Floating Point: myfloat = 7.0 OR myfloat = float(7)
       ```python
@@ -46,9 +46,10 @@
   4. Arithmetic and Concatenation works just like in js
       - (examples here?)
   5. Assignments can be done on more than one variable at the same time
-      - a,b = 3,4
-      print a
-      print b
+      ```python
+      a,b = 3,4
+      print(a)
+      print(b)```
   6. To console out your operations, use the `print()` function. Just like log(), but it's print() instead
       - print(1+1) //2
   7. Comments are denoted by '#'
@@ -88,6 +89,31 @@
           - squared = 7 ** 2 //49
           - cubed = 2 ** 3 //8
       2. Adding lists
+
+## If with conditionals
+
+    and/or
+    - Python uses the _words_ `and` and `or` for compound conditionals
+
+    ```python
+
+    x=2
+    y=3
+
+    if x == 2 and y == 3:
+    print('banana')
+    else:
+    print('pineapple')
+
+
+    if x == 2 or x == 3:
+    print('stark')
+    else:
+    print('lannister')
+
+    ```
+
+    - In example two, what if we instead wrote `if x==2 or 3`? "truthy" values are still a thing!
 
   ## Functions
     - using functions again analogous to js
